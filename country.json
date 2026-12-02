@@ -1,0 +1,1081 @@
+{
+  "name": "United Kingdom",
+  "slug": "united-kingdom",
+  "iso2": "GB",
+  "accent": "#012169",
+  "capital": "London",
+  "officialName": "United Kingdom of Great Britain and Northern Ireland",
+  "tagline": "GOV.UK departments under the prime minister and the Crown",
+  "population": "≈67.3 million",
+  "departmentsOnline": 19,
+  "languages": [
+    "English",
+    "Welsh",
+    "Scots Gaelic"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Follows UK ministerial departments on GOV.UK",
+    "Names the NHS, HMRC, Universal Credit and Student Finance",
+    "Separates England, Scotland, Wales and Northern Ireland"
+  ],
+  "priorityServices": [
+    "cabinet-office",
+    "treasury",
+    "fcdo",
+    "home-office",
+    "defence",
+    "justice"
+  ],
+  "nationalFocus": "NHS services, HMRC, Universal Credit and the Department for Education, under the Burnham government on GOV.UK.",
+  "geo": {
+    "levels": [
+      "Country of the UK",
+      "Local authority",
+      "Ward"
+    ],
+    "regions": [
+      {
+        "name": "England",
+        "districts": [
+          {
+            "name": "Westminster",
+            "areas": [
+              "St James's",
+              "Pimlico"
+            ]
+          },
+          {
+            "name": "Manchester",
+            "areas": [
+              "Didsbury",
+              "Ancoats"
+            ]
+          },
+          {
+            "name": "Birmingham",
+            "areas": [
+              "Ladywood",
+              "Edgbaston"
+            ]
+          },
+          {
+            "name": "Cornwall",
+            "areas": [
+              "Truro",
+              "Penzance"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scotland",
+        "districts": [
+          {
+            "name": "Glasgow City",
+            "areas": [
+              "Anderston",
+              "Pollokshields"
+            ]
+          },
+          {
+            "name": "City of Edinburgh",
+            "areas": [
+              "Leith",
+              "Morningside"
+            ]
+          },
+          {
+            "name": "Highland",
+            "areas": [
+              "Inverness",
+              "Fort William"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Wales",
+        "districts": [
+          {
+            "name": "Cardiff",
+            "areas": [
+              "Cathays",
+              "Canton"
+            ]
+          },
+          {
+            "name": "Swansea",
+            "areas": [
+              "Sketty",
+              "Morriston"
+            ]
+          },
+          {
+            "name": "Gwynedd",
+            "areas": [
+              "Bangor",
+              "Caernarfon"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Northern Ireland",
+        "districts": [
+          {
+            "name": "Belfast",
+            "areas": [
+              "Falls",
+              "Malone"
+            ]
+          },
+          {
+            "name": "Derry City and Strabane",
+            "areas": [
+              "Derry",
+              "Strabane"
+            ]
+          },
+          {
+            "name": "Armagh, Banbridge and Craigavon",
+            "areas": [
+              "Armagh",
+              "Banbridge"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary constitutional monarchy. The sovereign is head of state, and the prime minister leads the government because they command the House of Commons.",
+  "executive": "Checked 2 December 2026: King Charles III is head of state. Andy Burnham has been Prime Minister and Leader of the Labour Party since July 2026, when he succeeded Keir Starmer. Ministers sit in the UK government departments on GOV.UK.",
+  "repoDescription": "Citizen desk for the United Kingdom following GOV.UK departments under Prime Minister Andy Burnham, including the NHS, HMRC and the Department for Education. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.gov.uk/",
+    "https://www.nhs.uk/",
+    "https://www.gov.uk/government/organisations"
+  ],
+  "ministries": [
+    {
+      "slug": "cabinet-office",
+      "name": "Cabinet Office",
+      "icon": "Landmark",
+      "description": "The Cabinet Office supports the prime minister, coordinates departments and publishes cross-government work on GOV.UK.",
+      "services": [
+        {
+          "name": "GOV.UK account",
+          "description": "Create a GOV.UK account used to reach several department services."
+        },
+        {
+          "name": "Cabinet committee paper pointer",
+          "description": "Find which department leads a cross-government announcement."
+        },
+        {
+          "name": "Public appointment",
+          "description": "Apply for a public appointment listed by the Cabinet Office."
+        }
+      ],
+      "commonIssues": [
+        "GOV.UK account does not show the applicant in the United Kingdom",
+        "Cabinet committee paper pointer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Cabinet Office record"
+      ],
+      "documentTips": [
+        "Start GOV.UK account only after the identity document matches the spelling held by Cabinet Office.",
+        "Keep the receipt for Cabinet committee paper pointer; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File GOV.UK account",
+          "steps": [
+            {
+              "title": "Confirm GOV.UK account",
+              "body": "Check that Cabinet Office is the body that accepts GOV.UK account for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for GOV.UK account. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit GOV.UK account and save the reference number. Use it if you later ask about Public appointment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "treasury",
+      "name": "HM Treasury",
+      "icon": "Banknote",
+      "description": "HM Treasury sets economic policy. HM Revenue and Customs collects tax, including Self Assessment and VAT.",
+      "services": [
+        {
+          "name": "Self Assessment",
+          "description": "File a Self Assessment return with HM Revenue and Customs."
+        },
+        {
+          "name": "HMRC VAT account",
+          "description": "Register or file VAT in an HMRC business tax account."
+        },
+        {
+          "name": "National Insurance record",
+          "description": "Check a National Insurance contribution record with HMRC."
+        }
+      ],
+      "commonIssues": [
+        "Self Assessment does not show the applicant in the United Kingdom",
+        "HMRC VAT account was sent to an office that does not handle it",
+        "The name on the identity paper does not match the HM Treasury record"
+      ],
+      "documentTips": [
+        "Start Self Assessment only after the identity document matches the spelling held by HM Treasury.",
+        "Keep the receipt for HMRC VAT account; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Self Assessment",
+          "steps": [
+            {
+              "title": "Confirm Self Assessment",
+              "body": "Check that HM Treasury is the body that accepts Self Assessment for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Self Assessment. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Self Assessment and save the reference number. Use it if you later ask about National Insurance record."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fcdo",
+      "name": "Foreign, Commonwealth and Development Office",
+      "icon": "Globe",
+      "description": "The FCDO runs foreign policy, development and consular support for British people abroad.",
+      "services": [
+        {
+          "name": "Consular assistance abroad",
+          "description": "Contact a British embassy or consulate in an emergency."
+        },
+        {
+          "name": "Travel advice",
+          "description": "Read FCDO travel advice before a trip."
+        },
+        {
+          "name": "Legalisation of a UK document",
+          "description": "Ask the Legalisation Office to legalise a UK public document."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance abroad does not show the applicant in the United Kingdom",
+        "Travel advice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Foreign, Commonwealth and Development Office record"
+      ],
+      "documentTips": [
+        "Start Consular assistance abroad only after the identity document matches the spelling held by Foreign, Commonwealth and Development Office.",
+        "Keep the receipt for Travel advice; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance abroad",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance abroad",
+              "body": "Check that Foreign, Commonwealth and Development Office is the body that accepts Consular assistance abroad for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance abroad. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance abroad and save the reference number. Use it if you later ask about Legalisation of a UK document."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "home-office",
+      "name": "Home Office",
+      "icon": "Shield",
+      "description": "The Home Office covers immigration, passports through HM Passport Office, policing policy and security.",
+      "services": [
+        {
+          "name": "UK passport",
+          "description": "Apply for a British passport through HM Passport Office."
+        },
+        {
+          "name": "eVisa status",
+          "description": "View an eVisa or immigration status the Home Office holds."
+        },
+        {
+          "name": "Police certificate",
+          "description": "Request an ACRO police certificate for emigration or a visa."
+        }
+      ],
+      "commonIssues": [
+        "UK passport does not show the applicant in the United Kingdom",
+        "eVisa status was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Home Office record"
+      ],
+      "documentTips": [
+        "Start UK passport only after the identity document matches the spelling held by Home Office.",
+        "Keep the receipt for eVisa status; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File UK passport",
+          "steps": [
+            {
+              "title": "Confirm UK passport",
+              "body": "Check that Home Office is the body that accepts UK passport for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for UK passport. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit UK passport and save the reference number. Use it if you later ask about Police certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of Defence",
+      "icon": "Shield",
+      "description": "The Ministry of Defence directs the armed forces and veterans' coordination with the Office for Veterans' Affairs.",
+      "services": [
+        {
+          "name": "Armed forces recruitment",
+          "description": "Apply to join the Royal Navy, Army or Royal Air Force."
+        },
+        {
+          "name": "Service record",
+          "description": "Request a service record for a pension or employer."
+        },
+        {
+          "name": "Veterans' recognition",
+          "description": "Ask the Office for Veterans' Affairs which scheme applies."
+        }
+      ],
+      "commonIssues": [
+        "Armed forces recruitment does not show the applicant in the United Kingdom",
+        "Service record was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Defence record"
+      ],
+      "documentTips": [
+        "Start Armed forces recruitment only after the identity document matches the spelling held by Ministry of Defence.",
+        "Keep the receipt for Service record; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Armed forces recruitment",
+          "steps": [
+            {
+              "title": "Confirm Armed forces recruitment",
+              "body": "Check that Ministry of Defence is the body that accepts Armed forces recruitment for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Armed forces recruitment. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Armed forces recruitment and save the reference number. Use it if you later ask about Veterans' recognition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "Courts, tribunals, prisons and legal aid in England and Wales are Ministry of Justice responsibilities.",
+      "services": [
+        {
+          "name": "Court claim",
+          "description": "Start or respond to a money claim in the civil courts."
+        },
+        {
+          "name": "Legal aid check",
+          "description": "Check whether a case qualifies for legal aid."
+        },
+        {
+          "name": "Probate application",
+          "description": "Apply for probate through the HMCTS probate service."
+        }
+      ],
+      "commonIssues": [
+        "Court claim does not show the applicant in the United Kingdom",
+        "Legal aid check was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice record"
+      ],
+      "documentTips": [
+        "Start Court claim only after the identity document matches the spelling held by Ministry of Justice.",
+        "Keep the receipt for Legal aid check; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Court claim",
+          "steps": [
+            {
+              "title": "Confirm Court claim",
+              "body": "Check that Ministry of Justice is the body that accepts Court claim for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Court claim. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Court claim and save the reference number. Use it if you later ask about Probate application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "health",
+      "name": "Department of Health and Social Care",
+      "icon": "HeartPulse",
+      "description": "The Department of Health and Social Care leads the NHS in England. Scotland, Wales and Northern Ireland run their own health services.",
+      "services": [
+        {
+          "name": "NHS App record",
+          "description": "View GP and hospital information in the NHS App where the practice offers it."
+        },
+        {
+          "name": "NHS number",
+          "description": "Find or request an NHS number for care in England."
+        },
+        {
+          "name": "Prescription charge exemption",
+          "description": "Check a prescription charge exemption for England."
+        }
+      ],
+      "commonIssues": [
+        "NHS App record does not show the applicant in the United Kingdom",
+        "NHS number was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department of Health and Social Care record"
+      ],
+      "documentTips": [
+        "Start NHS App record only after the identity document matches the spelling held by Department of Health and Social Care.",
+        "Keep the receipt for NHS number; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NHS App record",
+          "steps": [
+            {
+              "title": "Confirm NHS App record",
+              "body": "Check that Department of Health and Social Care is the body that accepts NHS App record for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for NHS App record. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit NHS App record and save the reference number. Use it if you later ask about Prescription charge exemption."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Department for Education",
+      "icon": "GraduationCap",
+      "description": "The Department for Education covers schools and skills in England. Student Finance England pays undergraduate support. Devolved governments run their own systems.",
+      "services": [
+        {
+          "name": "Student Finance England",
+          "description": "Apply for undergraduate student finance for a course in England."
+        },
+        {
+          "name": "School admissions in England",
+          "description": "Apply for a school place through the local authority admissions scheme."
+        },
+        {
+          "name": "Apprenticeship service",
+          "description": "Find or record an apprenticeship on the apprenticeship service."
+        }
+      ],
+      "commonIssues": [
+        "Student Finance England does not show the applicant in the United Kingdom",
+        "School admissions in England was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department for Education record"
+      ],
+      "documentTips": [
+        "Start Student Finance England only after the identity document matches the spelling held by Department for Education.",
+        "Keep the receipt for School admissions in England; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Student Finance England",
+          "steps": [
+            {
+              "title": "Confirm Student Finance England",
+              "body": "Check that Department for Education is the body that accepts Student Finance England for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Student Finance England. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Student Finance England and save the reference number. Use it if you later ask about Apprenticeship service."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "transport",
+      "name": "Department for Transport",
+      "icon": "Train",
+      "description": "Transport policy and the Driver and Vehicle Licensing Agency sit with the Department for Transport.",
+      "services": [
+        {
+          "name": "DVLA driving licence",
+          "description": "Renew a driving licence with the Driver and Vehicle Licensing Agency."
+        },
+        {
+          "name": "Vehicle tax",
+          "description": "Tax a vehicle using the DVLA vehicle record."
+        },
+        {
+          "name": "Blue Badge",
+          "description": "Apply for a Blue Badge through the local authority under the national scheme."
+        }
+      ],
+      "commonIssues": [
+        "DVLA driving licence does not show the applicant in the United Kingdom",
+        "Vehicle tax was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department for Transport record"
+      ],
+      "documentTips": [
+        "Start DVLA driving licence only after the identity document matches the spelling held by Department for Transport.",
+        "Keep the receipt for Vehicle tax; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File DVLA driving licence",
+          "steps": [
+            {
+              "title": "Confirm DVLA driving licence",
+              "body": "Check that Department for Transport is the body that accepts DVLA driving licence for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for DVLA driving licence. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit DVLA driving licence and save the reference number. Use it if you later ask about Blue Badge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Department for Energy Security and Net Zero",
+      "icon": "Zap",
+      "description": "Energy security, net zero and consumer energy schemes are this department's field.",
+      "services": [
+        {
+          "name": "Warm Home Discount",
+          "description": "Check Warm Home Discount eligibility with the supplier and the scheme rules."
+        },
+        {
+          "name": "Ofgem complaint pointer",
+          "description": "Find when an energy complaint goes to the supplier and when Ofgem's rules apply."
+        },
+        {
+          "name": "Boiler upgrade scheme",
+          "description": "Ask whether a home qualifies for a boiler or heat-pump grant."
+        }
+      ],
+      "commonIssues": [
+        "Warm Home Discount does not show the applicant in the United Kingdom",
+        "Ofgem complaint pointer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department for Energy Security and Net Zero record"
+      ],
+      "documentTips": [
+        "Start Warm Home Discount only after the identity document matches the spelling held by Department for Energy Security and Net Zero.",
+        "Keep the receipt for Ofgem complaint pointer; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Warm Home Discount",
+          "steps": [
+            {
+              "title": "Confirm Warm Home Discount",
+              "body": "Check that Department for Energy Security and Net Zero is the body that accepts Warm Home Discount for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Warm Home Discount. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Warm Home Discount and save the reference number. Use it if you later ask about Boiler upgrade scheme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science",
+      "name": "Department for Science, Innovation and Technology",
+      "icon": "Radio",
+      "description": "Digital infrastructure, science funding and data protection policy are coordinated by this department.",
+      "services": [
+        {
+          "name": "UKRI grant finder",
+          "description": "Find a UK Research and Innovation grant the department sponsors."
+        },
+        {
+          "name": "Ofcom complaint pointer",
+          "description": "Find which Ofcom duty covers a telecoms or broadcast complaint."
+        },
+        {
+          "name": "Digital identity check",
+          "description": "Use a certified digital identity check where a GOV.UK service asks for one."
+        }
+      ],
+      "commonIssues": [
+        "UKRI grant finder does not show the applicant in the United Kingdom",
+        "Ofcom complaint pointer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department for Science, Innovation and Technology record"
+      ],
+      "documentTips": [
+        "Start UKRI grant finder only after the identity document matches the spelling held by Department for Science, Innovation and Technology.",
+        "Keep the receipt for Ofcom complaint pointer; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File UKRI grant finder",
+          "steps": [
+            {
+              "title": "Confirm UKRI grant finder",
+              "body": "Check that Department for Science, Innovation and Technology is the body that accepts UKRI grant finder for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for UKRI grant finder. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit UKRI grant finder and save the reference number. Use it if you later ask about Digital identity check."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dwp",
+      "name": "Department for Work and Pensions",
+      "icon": "HandHeart",
+      "description": "Universal Credit, the State Pension and disability benefits are administered by the Department for Work and Pensions.",
+      "services": [
+        {
+          "name": "Universal Credit",
+          "description": "Make or manage a Universal Credit claim."
+        },
+        {
+          "name": "State Pension forecast",
+          "description": "Get a State Pension forecast from the department."
+        },
+        {
+          "name": "Personal Independence Payment",
+          "description": "Apply for Personal Independence Payment."
+        }
+      ],
+      "commonIssues": [
+        "Universal Credit does not show the applicant in the United Kingdom",
+        "State Pension forecast was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department for Work and Pensions record"
+      ],
+      "documentTips": [
+        "Start Universal Credit only after the identity document matches the spelling held by Department for Work and Pensions.",
+        "Keep the receipt for State Pension forecast; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Universal Credit",
+          "steps": [
+            {
+              "title": "Confirm Universal Credit",
+              "body": "Check that Department for Work and Pensions is the body that accepts Universal Credit for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Universal Credit. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Universal Credit and save the reference number. Use it if you later ask about Personal Independence Payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "business",
+      "name": "Department for Business and Trade",
+      "icon": "Briefcase",
+      "description": "Business policy, trade and Companies House sit with this department. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Companies House filing",
+          "description": "File a confirmation statement at Companies House."
+        },
+        {
+          "name": "Export Support Service",
+          "description": "Ask the Export Support Service about selling from the UK."
+        },
+        {
+          "name": "Employment tribunal pointer",
+          "description": "Find how an employment claim is started in the tribunal system."
+        }
+      ],
+      "commonIssues": [
+        "Companies House filing does not show the applicant in the United Kingdom",
+        "Export Support Service was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department for Business and Trade record"
+      ],
+      "documentTips": [
+        "Start Companies House filing only after the identity document matches the spelling held by Department for Business and Trade.",
+        "Keep the receipt for Export Support Service; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Companies House filing",
+          "steps": [
+            {
+              "title": "Confirm Companies House filing",
+              "body": "Check that Department for Business and Trade is the body that accepts Companies House filing for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Companies House filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Companies House filing and save the reference number. Use it if you later ask about Employment tribunal pointer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defra",
+      "name": "Department for Environment, Food and Rural Affairs",
+      "icon": "Leaf",
+      "description": "Farming payments, the Environment Agency and food standards coordination sit with DEFRA.",
+      "services": [
+        {
+          "name": "Rural payments",
+          "description": "Submit a rural-payments claim for an English farm scheme."
+        },
+        {
+          "name": "Environment Agency permit",
+          "description": "Apply for an environmental permit from the Environment Agency."
+        },
+        {
+          "name": "Food business registration",
+          "description": "Register a food business with the local authority under food law DEFRA's agencies frame."
+        }
+      ],
+      "commonIssues": [
+        "Rural payments does not show the applicant in the United Kingdom",
+        "Environment Agency permit was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department for Environment, Food and Rural Affairs record"
+      ],
+      "documentTips": [
+        "Start Rural payments only after the identity document matches the spelling held by Department for Environment, Food and Rural Affairs.",
+        "Keep the receipt for Environment Agency permit; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Rural payments",
+          "steps": [
+            {
+              "title": "Confirm Rural payments",
+              "body": "Check that Department for Environment, Food and Rural Affairs is the body that accepts Rural payments for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Rural payments. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Rural payments and save the reference number. Use it if you later ask about Food business registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "housing",
+      "name": "Ministry of Housing, Communities and Local Government",
+      "icon": "Home",
+      "description": "Housing, planning in England and the local-government finance framework are this ministry's field.",
+      "services": [
+        {
+          "name": "Help to Buy or successor query",
+          "description": "Ask which home-ownership scheme is open for a purchase in England."
+        },
+        {
+          "name": "Planning application",
+          "description": "Submit a planning application to the local planning authority."
+        },
+        {
+          "name": "Homelessness duty",
+          "description": "Ask a local housing authority how the homelessness duty is assessed."
+        }
+      ],
+      "commonIssues": [
+        "Help to Buy or successor query does not show the applicant in the United Kingdom",
+        "Planning application was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Housing, Communities and Local Government record"
+      ],
+      "documentTips": [
+        "Start Help to Buy or successor query only after the identity document matches the spelling held by Ministry of Housing, Communities and Local Government.",
+        "Keep the receipt for Planning application; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Help to Buy or successor query",
+          "steps": [
+            {
+              "title": "Confirm Help to Buy or successor query",
+              "body": "Check that Ministry of Housing, Communities and Local Government is the body that accepts Help to Buy or successor query for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Help to Buy or successor query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Help to Buy or successor query and save the reference number. Use it if you later ask about Homelessness duty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "Department for Culture, Media and Sport",
+      "icon": "Landmark",
+      "description": "Culture, media, sport and tourism policy, including listed-building coordination, sit with this department.",
+      "services": [
+        {
+          "name": "Listed building consent pointer",
+          "description": "Find whether listed building consent is needed before works."
+        },
+        {
+          "name": "Sport England grant",
+          "description": "Find a Sport England grant for a community club."
+        },
+        {
+          "name": "Visitor visa is not this desk",
+          "description": "Tourism policy questions come here; a visa itself is a Home Office matter."
+        }
+      ],
+      "commonIssues": [
+        "Listed building consent pointer does not show the applicant in the United Kingdom",
+        "Sport England grant was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Department for Culture, Media and Sport record"
+      ],
+      "documentTips": [
+        "Start Listed building consent pointer only after the identity document matches the spelling held by Department for Culture, Media and Sport.",
+        "Keep the receipt for Sport England grant; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Listed building consent pointer",
+          "steps": [
+            {
+              "title": "Confirm Listed building consent pointer",
+              "body": "Check that Department for Culture, Media and Sport is the body that accepts Listed building consent pointer for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Listed building consent pointer. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Listed building consent pointer and save the reference number. Use it if you later ask about Visitor visa is not this desk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "scotland-office",
+      "name": "Scotland Office",
+      "icon": "Landmark",
+      "description": "The Scotland Office represents the UK government in Scotland and handles reserved matters alongside the Scottish Government.",
+      "services": [
+        {
+          "name": "Reserved-matter query",
+          "description": "Ask whether a subject is reserved to the UK Parliament or devolved."
+        },
+        {
+          "name": "UK government office in Scotland",
+          "description": "Find the UK government office in Edinburgh for a reserved service."
+        },
+        {
+          "name": "Scotland Act question",
+          "description": "Read which Scotland Act heading a power falls under."
+        }
+      ],
+      "commonIssues": [
+        "Reserved-matter query does not show the applicant in the United Kingdom",
+        "UK government office in Scotland was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Scotland Office record"
+      ],
+      "documentTips": [
+        "Start Reserved-matter query only after the identity document matches the spelling held by Scotland Office.",
+        "Keep the receipt for UK government office in Scotland; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Reserved-matter query",
+          "steps": [
+            {
+              "title": "Confirm Reserved-matter query",
+              "body": "Check that Scotland Office is the body that accepts Reserved-matter query for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Reserved-matter query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Reserved-matter query and save the reference number. Use it if you later ask about Scotland Act question."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "wales-office",
+      "name": "Wales Office",
+      "icon": "Landmark",
+      "description": "The Wales Office represents the UK government in Wales on reserved matters alongside the Welsh Government.",
+      "services": [
+        {
+          "name": "Reserved matter in Wales",
+          "description": "Ask whether a Welsh question is reserved or devolved."
+        },
+        {
+          "name": "UK government office in Wales",
+          "description": "Find the UK government office in Cardiff for a reserved service."
+        },
+        {
+          "name": "Welsh-language service pointer",
+          "description": "Ask which UK department must offer a Welsh-language service."
+        }
+      ],
+      "commonIssues": [
+        "Reserved matter in Wales does not show the applicant in the United Kingdom",
+        "UK government office in Wales was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Wales Office record"
+      ],
+      "documentTips": [
+        "Start Reserved matter in Wales only after the identity document matches the spelling held by Wales Office.",
+        "Keep the receipt for UK government office in Wales; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Reserved matter in Wales",
+          "steps": [
+            {
+              "title": "Confirm Reserved matter in Wales",
+              "body": "Check that Wales Office is the body that accepts Reserved matter in Wales for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Reserved matter in Wales. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Reserved matter in Wales and save the reference number. Use it if you later ask about Welsh-language service pointer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "nio",
+      "name": "Northern Ireland Office",
+      "icon": "Landmark",
+      "description": "The Northern Ireland Office handles excepted and reserved matters and the UK government's role under the devolution settlement.",
+      "services": [
+        {
+          "name": "Excepted-matter query",
+          "description": "Ask whether a subject is excepted, reserved or transferred in Northern Ireland."
+        },
+        {
+          "name": "Legacy or political-process notice",
+          "description": "Read a Northern Ireland Office notice on a political or legacy process."
+        },
+        {
+          "name": "UK service in Northern Ireland",
+          "description": "Find which UK department delivers a non-devolved service in Northern Ireland."
+        }
+      ],
+      "commonIssues": [
+        "Excepted-matter query does not show the applicant in the United Kingdom",
+        "Legacy or political-process notice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Northern Ireland Office record"
+      ],
+      "documentTips": [
+        "Start Excepted-matter query only after the identity document matches the spelling held by Northern Ireland Office.",
+        "Keep the receipt for Legacy or political-process notice; local counters in the United Kingdom ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Excepted-matter query",
+          "steps": [
+            {
+              "title": "Confirm Excepted-matter query",
+              "body": "Check that Northern Ireland Office is the body that accepts Excepted-matter query for a resident of the United Kingdom, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Excepted-matter query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Excepted-matter query and save the reference number. Use it if you later ask about UK service in Northern Ireland."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
